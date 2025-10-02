@@ -1,0 +1,9 @@
+{
+  "name": "havenhive-feedback-form",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "dependencies": {
+    "googleapis": "^126.0.1"
+  }
+}
